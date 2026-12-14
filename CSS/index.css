@@ -192,16 +192,13 @@ h2 {
 }
 
 .weather-app,
-.project-video {
+.todo-app {
     min-width: 0;
     margin: 0;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: 12px;
     background: #fffafc;
-}
-
-.weather-app {
     padding: 20px;
     text-align: center;
 }
